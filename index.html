@@ -115,7 +115,7 @@
     async function fetchSeries(from) {
       const end = new Date();
       const start = new Date();
-      start.setDate(end.getDate() - 9);
+      start.setDate(end.getDate() - 40); // 넉넉히 받아서 최신 데이터 확보
       const url = `https://api.frankfurter.dev/v1/${ymd(start)}..${ymd(end)}?base=${from}&symbols=KRW`;
       const res = await fetch(url);
       if (!res.ok) throw new Error('네트워크 오류');
